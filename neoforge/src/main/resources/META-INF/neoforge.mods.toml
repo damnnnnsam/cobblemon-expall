@@ -1,6 +1,6 @@
 modLoader = "javafml"
 loaderVersion = "[1,)"
-license = "MIT License"
+license = "Unlicensed"
 
 [[mods]]
 modId = "cobblemonexpall"

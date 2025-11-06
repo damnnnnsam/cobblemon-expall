@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "id": "cobblemon_multiplatform_mdk",
+  "id": "cobblemonexpall",
   "version": "${version}",
-  "name": "Cobblemon Multi-platform Fabric MDK",
-  "description": "A MDK useful for Fabric Development",
+  "name": "Cobblemon Exp All",
+  "description": "A mod to implement the pokemon exp all mechanic to cobblemon",
   "authors": [
-    "The Cobblemon Team"
+    "damnnnnsam"
   ],
   "license": "Unlicensed",
   "icon": "assets/example/icon.png",
@@ -17,6 +17,7 @@
   },
   "depends": {
     "minecraft": "1.21.1",
-    "cobblemon": ">=1.6.0"
+    "cobblemon": ">=1.6.0",
+    "java": "21"
   }
 }
